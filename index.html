@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#3a0b2a;color:#fff4ec;font:18px/1.5 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}</style></head>
 <body><p id="m">Opening…</p><script>
+addEventListener('hashchange',()=>location.reload());
 (async()=>{const m=document.getElementById('m');
 const k=location.hash.slice(1).replace(/-/g,'+').replace(/_/g,'/');
 if(!k){m.textContent='This page only opens with its full link.';return}
